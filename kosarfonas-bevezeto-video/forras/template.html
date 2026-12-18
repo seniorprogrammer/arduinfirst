@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kosárfonás kezdőknek – 5 perces bevezető videó</title>
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;background:#1d1812;color:#f3e9d6;font-family:"Segoe UI","Helvetica Neue",Arial,"DejaVu Sans",sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center}
+  header{width:min(1280px,100%);padding:14px 16px 4px}
+  h1{font-size:1.15rem;margin:0;font-weight:600}
+  h1 span{opacity:.65;font-weight:400;font-size:.9rem;margin-left:8px}
+  .wrap{width:min(1280px,100%);padding:0 16px 16px}
+  .stage{position:relative;background:#000;border-radius:10px;overflow:hidden;box-shadow:0 8px 30px #0008}
+  canvas{display:block;width:100%;height:auto;aspect-ratio:16/9;cursor:pointer}
+  .bar{display:flex;gap:10px;align-items:center;margin-top:10px;flex-wrap:wrap}
+  button{background:#c9a66b;color:#2a1d0c;border:0;border-radius:8px;padding:9px 16px;font-size:1rem;font-weight:600;cursor:pointer}
+  button.sec{background:#3a3125;color:#f3e9d6}
+  button:focus-visible,input:focus-visible{outline:3px solid #fff;outline-offset:2px}
+  input[type=range]{flex:1;min-width:160px;accent-color:#c9a66b}
+  .time{font-variant-numeric:tabular-nums;min-width:96px;text-align:right;opacity:.85}
+  nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  nav button{padding:6px 10px;font-size:.85rem;font-weight:500}
+  nav button.on{background:#c9a66b;color:#2a1d0c}
+  .note{font-size:.85rem;opacity:.7;line-height:1.5;margin-top:12px}
+  .note a{color:#e7c88f}
+  #err{display:none;margin-top:8px;color:#ffcf9a;font-size:.9rem}
+</style>
+</head>
+<body>
+<header><h1>Kosárfonás kezdőknek <span>5 perces bevezető · magyar felirat és hang</span></h1></header>
+<div class="wrap">
+  <div class="stage"><canvas id="c" width="1280" height="720" role="img" aria-label="Animált bevezető videó a kosárfonás alapjairól, magyar felirattal"></canvas></div>
+  <div class="bar">
+    <button id="play">▶ Lejátszás</button>
+    <input id="seek" type="range" min="0" max="1000" value="0" aria-label="Tekerés">
+    <span class="time" id="time">0:00 / 5:03</span>
+    <button class="sec" id="cc" aria-pressed="true">Felirat: be</button>
+    <button class="sec" id="mute" aria-pressed="false">Hang: be</button>
+  </div>
+  <div id="err">A hangfájl (narracio.mp3) nem töltődött be, ezért a videó hang nélkül fut. Az animáció és a felirat így is működik.</div>
+  <nav id="chapters" aria-label="Fejezetek"></nav>
+  <p class="note">A narráció számítógéppel generált hang (espeak-ng, magyar), ezért kissé gépies. A tartalom a kosárfonás kezdő tanfolyami tervhez igazodik; az áztatás idejére szándékosan nem adunk számot, azt mindig a mester útmutatása szerint kell megválasztani. Az MP4 változat a <code>kosarfonas-bevezeto.mp4</code> fájl.</p>
+</div>
+<audio id="au" src="narracio.mp3" preload="auto"></audio>
+<script>
+const TL = /*TIMELINE*/null;
+/*DRAW*/
+</script>
+</body>
+</html>
