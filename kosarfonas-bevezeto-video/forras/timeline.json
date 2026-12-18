@@ -1,0 +1,369 @@
+{
+ "total": 303.074,
+ "scenes": [
+  {
+   "id": "cim",
+   "title": "Kosárfonás kezdőknek",
+   "start": 0.0,
+   "end": 15.575,
+   "sents": [
+    {
+     "text": "Üdvözöllek! Ebben az ötperces bevezetőben megismerkedsz a kosárfonás alapjaival.",
+     "start": 0.4,
+     "end": 6.644
+    },
+    {
+     "text": "Megnézzük, mi kell hozzá, hogyan épül fel egy kosár, és hogyan készül el az első, fülesű kosarad.",
+     "start": 6.994,
+     "end": 14.675
+    }
+   ]
+  },
+  {
+   "id": "mi",
+   "title": "Mi a kosárfonás?",
+   "start": 15.575,
+   "end": 42.832,
+   "sents": [
+    {
+     "text": "A kosárfonás olyan mesterség, amelyben hajlékony szálakat, például fűzvesszőt fonunk egymásba, és így készül kosár, tálca vagy más használati tárgy.",
+     "start": 15.975,
+     "end": 27.092
+    },
+    {
+     "text": "Nem kell hozzá bonyolult gép, főleg a két kezed és sok türelem.",
+     "start": 27.442,
+     "end": 32.135
+    },
+    {
+     "text": "Magyarországon is él ez a hagyomány: a Hagyományok Háza például lépésenkénti leírást közöl egy fűzvesszőből készülő tálcáról.",
+     "start": 32.485,
+     "end": 41.932
+    }
+   ]
+  },
+  {
+   "id": "anyag",
+   "title": "Az alapanyag: fűzvessző",
+   "start": 42.832,
+   "end": 65.952,
+   "sents": [
+    {
+     "text": "Az alapanyag leggyakrabban fűzvessző.",
+     "start": 43.232,
+     "end": 46.019
+    },
+    {
+     "text": "A Hagyományok Háza egyik leírása például egy köteg nyolcvan–száz centiméteres vesszőt ír elő egy egyszerű tálcához.",
+     "start": 46.369,
+     "end": 55.048
+    },
+    {
+     "text": "Kapható hántolatlan és hántolt vessző is.",
+     "start": 55.398,
+     "end": 58.773
+    },
+    {
+     "text": "Érdemes kosárfonó mestereknél vagy kézműves alapanyag-kereskedőknél érdeklődni.",
+     "start": 59.123,
+     "end": 65.052
+    }
+   ]
+  },
+  {
+   "id": "eszkoz",
+   "title": "Eszközök",
+   "start": 65.952,
+   "end": 100.485,
+   "sents": [
+    {
+     "text": "Az eszközökből kevés is elég.",
+     "start": 66.352,
+     "end": 68.797
+    },
+    {
+     "text": "Kell egy éles, erős metszőolló a vessző vágásához, és egy kés a hegyezéshez.",
+     "start": 69.147,
+     "end": 75.34
+    },
+    {
+     "text": "Az árral, vagyis az árvéssővel, vagy egy vékony szöggel lyukat nyithatsz a fenéken.",
+     "start": 75.69,
+     "end": 81.893
+    },
+    {
+     "text": "Ragasztószalag vagy drót segít ideiglenesen rögzíteni a részeket.",
+     "start": 82.243,
+     "end": 86.797
+    },
+    {
+     "text": "Szükséged lesz egy nagy kádra az áztatáshoz, és egy nedves ruhára, hogy fonás közben nedvesen tartsd a vesszőt.",
+     "start": 87.147,
+     "end": 95.444
+    },
+    {
+     "text": "A kezed védelmére való a vászonkötény és a kesztyű.",
+     "start": 95.794,
+     "end": 99.585
+    }
+   ]
+  },
+  {
+   "id": "elokesz",
+   "title": "A vessző előkészítése",
+   "start": 100.485,
+   "end": 128.008,
+   "sents": [
+    {
+     "text": "Fonás előtt elő kell készíteni a vesszőt.",
+     "start": 100.885,
+     "end": 104.136
+    },
+    {
+     "text": "Először válogasd ki az ép, egyforma hosszú szálakat.",
+     "start": 104.486,
+     "end": 108.493
+    },
+    {
+     "text": "A száraz vesszőt áztatni kell, hogy hajlékony legyen. Az áztatás idejére nem mondok számot: kövesd a mestered útmutatását.",
+     "start": 108.843,
+     "end": 118.175
+    },
+    {
+     "text": "Ezután a karónak szánt végeket megélesíted, vagyis hegyezed.",
+     "start": 118.525,
+     "end": 123.135
+    },
+    {
+     "text": "Végül a vesszőt nedvesen tartod, amíg dolgozol.",
+     "start": 123.485,
+     "end": 127.108
+    }
+   ]
+  },
+  {
+   "id": "reszek",
+   "title": "A kosár részei",
+   "start": 128.008,
+   "end": 150.146,
+   "sents": [
+    {
+     "text": "Egy kosárnak néhány alapvető része van.",
+     "start": 128.408,
+     "end": 131.496
+    },
+    {
+     "text": "A fenék a kosár talpa.",
+     "start": 131.846,
+     "end": 133.783
+    },
+    {
+     "text": "A karók a fenékből felfelé álló merev vesszők, ezek adják a váz formáját.",
+     "start": 134.133,
+     "end": 140.037
+    },
+    {
+     "text": "A fonó a hajlékony vessző, amelyet a karók közé fonsz.",
+     "start": 140.387,
+     "end": 144.454
+    },
+    {
+     "text": "A perem a kosár felső lezárása, a fül pedig a fogantyú.",
+     "start": 144.804,
+     "end": 149.246
+    }
+   ]
+  },
+  {
+   "id": "alapfonas",
+   "title": "Az alapfonás",
+   "start": 150.146,
+   "end": 173.123,
+   "sents": [
+    {
+     "text": "Az első tanulnivaló az egyszerű alapfonás.",
+     "start": 150.546,
+     "end": 153.773
+    },
+    {
+     "text": "A fonó felváltva halad a karók előtt, majd mögöttük, és így fogja össze őket.",
+     "start": 154.123,
+     "end": 160.188
+    },
+    {
+     "text": "Először érdemes papírcsíkkal gyakorolni, mert az olcsó, és nem kell áztatni.",
+     "start": 160.538,
+     "end": 166.266
+    },
+    {
+     "text": "A gyakorlófeladat: fonj egy harminc centiméter hosszú, egyenletes sávot.",
+     "start": 166.616,
+     "end": 172.223
+    }
+   ]
+  },
+  {
+   "id": "fenek",
+   "title": "A fenék",
+   "start": 173.123,
+   "end": 194.202,
+   "sents": [
+    {
+     "text": "Az első kosarad fenekét keresztfenékként készíted.",
+     "start": 173.523,
+     "end": 177.509
+    },
+    {
+     "text": "A vesszők keresztbe kerülnek, középen rögzíted őket, és ebben az ár is segíthet.",
+     "start": 177.859,
+     "end": 184.12
+    },
+    {
+     "text": "Ezután a fenék szélén felállítod a karókat.",
+     "start": 184.47,
+     "end": 187.857
+    },
+    {
+     "text": "Kezdőként egy kicsi, nagyjából tizenöt centis fenék a jó gyakorlat.",
+     "start": 188.207,
+     "end": 193.302
+    }
+   ]
+  },
+  {
+   "id": "oldal",
+   "title": "Az oldal felfonása",
+   "start": 194.202,
+   "end": 216.175,
+   "sents": [
+    {
+     "text": "Ha áll a fenék és a karók, jön az oldal felfonása.",
+     "start": 194.602,
+     "end": 198.661
+    },
+    {
+     "text": "A karókat finoman felfelé hajlítod, majd a fonóval körbe-körbe haladsz.",
+     "start": 199.011,
+     "end": 204.18
+    },
+    {
+     "text": "Figyelj az egyenletes sorokra, és arra, hogy a kosár formája ne torzuljon.",
+     "start": 204.53,
+     "end": 210.099
+    },
+    {
+     "text": "A tervben a kis kosár oldalát tíz centiméter magasra fonod fel.",
+     "start": 210.449,
+     "end": 215.275
+    }
+   ]
+  },
+  {
+   "id": "perem",
+   "title": "A perem lezárása",
+   "start": 216.175,
+   "end": 231.409,
+   "sents": [
+    {
+     "text": "Amikor elérted a kívánt magasságot, lezárod a peremet.",
+     "start": 216.575,
+     "end": 220.833
+    },
+    {
+     "text": "A karók végeit visszahajtod és a fonásba illeszted, ezt szegésnek is nevezik.",
+     "start": 221.183,
+     "end": 226.883
+    },
+    {
+     "text": "Így a kosár széle rendezett és szilárd lesz.",
+     "start": 227.233,
+     "end": 230.509
+    }
+   ]
+  },
+  {
+   "id": "ful",
+   "title": "A fül",
+   "start": 231.409,
+   "end": 245.393,
+   "sents": [
+    {
+     "text": "Végül jön a fül.",
+     "start": 231.809,
+     "end": 233.273
+    },
+    {
+     "text": "Beépíted a kosárba, majd megerősíted, hogy bírja a terhelést.",
+     "start": 233.623,
+     "end": 238.352
+    },
+    {
+     "text": "A fül készítéséről a magyar nyelvű anyaglistában két részes videót is találsz.",
+     "start": 238.702,
+     "end": 244.493
+    }
+   ]
+  },
+  {
+   "id": "tippek",
+   "title": "Tippek kezdőknek",
+   "start": 245.393,
+   "end": 273.479,
+   "sents": [
+    {
+     "text": "Néhány tipp kezdőknek.",
+     "start": 245.793,
+     "end": 247.742
+    },
+    {
+     "text": "Az első két hétben gyakorolj papírcsíkkal.",
+     "start": 248.092,
+     "end": 251.418
+    },
+    {
+     "text": "Fonás közben tartsd nedvesen a vesszőt, és kezdj kicsi kosárral.",
+     "start": 251.768,
+     "end": 256.719
+    },
+    {
+     "text": "Nézz meg legalább két magyar videót, és írd le saját szavaiddal, mi a fenék, a karó és a fonó.",
+     "start": 257.069,
+     "end": 264.34
+    },
+    {
+     "text": "Ha tudsz, keress egy kosárfonó mestert vagy helyi népművészeti egyesületet, mert élőben a legkönnyebb tanulni.",
+     "start": 264.69,
+     "end": 272.579
+    }
+   ]
+  },
+  {
+   "id": "terv",
+   "title": "A nyolchetes terv",
+   "start": 273.479,
+   "end": 303.074,
+   "sents": [
+    {
+     "text": "A teljes tanfolyam nyolc hétig tart, heti három-négy órával.",
+     "start": 273.879,
+     "end": 278.616
+    },
+    {
+     "text": "Az első hetekben megismered az eszközöket és előkészíted a vesszőt, aztán jön az alapfonás, a fenék, az oldal, a perem és a fül.",
+     "start": 278.966,
+     "end": 288.669
+    },
+    {
+     "text": "A nyolcadik héten lefényképezed az első kosarad, és kezded a másodikat.",
+     "start": 289.019,
+     "end": 294.688
+    },
+    {
+     "text": "A teljes anyaglistát és a heti tervet megtalálod a tanfolyami tervben. Sok sikert, jó fonást!",
+     "start": 295.038,
+     "end": 302.174
+    }
+   ]
+  }
+ ]
+}
